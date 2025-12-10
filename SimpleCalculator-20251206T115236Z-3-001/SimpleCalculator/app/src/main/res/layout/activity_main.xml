@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5"
+    tools:context=".MainActivity">
+
+    <!-- CardView cho màn hình hiển thị -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Ô nhập liệu số thứ nhất -->
+            <EditText
+                android:id="@+id/edtNumber1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="First Number"
+                android:inputType="numberDecimal|numberSigned"
+                android:textSize="22sp"
+                android:gravity="end"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/edittext_background" />
+
+            <!-- Ô nhập liệu số thứ hai -->
+            <EditText
+                android:id="@+id/edtNumber2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Second Number"
+                android:inputType="numberDecimal|numberSigned"
+                android:textSize="22sp"
+                android:gravity="end"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background" />
+
+            <!-- Đường kẻ ngang phân cách -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Kết quả tính toán -->
+            <TextView
+                android:id="@+id/txtResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:text="0"
+                android:textColor="@android:color/black"
+                android:textSize="48sp"
+                android:textStyle="bold"
+                tools:text="125"/>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- GridLayout cho các nút bấm -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="24dp"
+        android:columnCount="2"
+        android:rowCount="3">
+
+        <!-- =================== MÀU NÚT ĐÃ ĐƯỢC THAY ĐỔI =================== -->
+        <!-- Hàng 1 -->
+        <Button
+            android:id="@+id/btnAdd"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="8dp"
+            android:background="@drawable/button_background"
+            android:text="+"
+            android:textColor="@color/color_accent"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/btnSub"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="8dp"
+            android:background="@drawable/button_background"
+            android:text="-"
+            android:textColor="@color/color_accent"
+            android:textSize="34sp" />
+
+        <!-- Hàng 2 -->
+        <Button
+            android:id="@+id/btnMul"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="8dp"
+            android:background="@drawable/button_background"
+            android:text="×"
+            android:textColor="@color/color_accent"
+            android:textSize="34sp" />
+
+        <Button
+            android:id="@+id/btnDiv"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="8dp"
+            android:background="@drawable/button_background"
+            android:text="÷"
+            android:textColor="@color/color_accent"
+            android:textSize="34sp" />
+        <!-- ================================================================ -->
+
+        <!-- Hàng 3: Nút Clear (Xóa) -->
+        <Button
+            android:id="@+id/btnClear"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_columnSpan="2"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="8dp"
+            android:background="@drawable/button_background"
+            android:text="CLEAR"
+            android:textColor="?attr/colorError"
+            android:textSize="20sp" />
+
+    </GridLayout>
+
+</LinearLayout>

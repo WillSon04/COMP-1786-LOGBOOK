@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Photo Viewer App</string>
+    <string name="image_progress">Image %1$d / %2$d</string>
+    <string name="no_images_found">No images found.</string>
+</resources>
